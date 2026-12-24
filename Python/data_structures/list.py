@@ -16,9 +16,31 @@ fruits_list = ["apple", "guava", "mango"]
 #     print(i)
 
 #List Methods
+# help(list)
 
+# nums = [3, 1, 2]
 
+# # Add
+# nums.append(4)          # [3, 1, 2, 4]
+# nums.insert(1, 9)       # [3, 9, 1, 2, 4]
+# nums.extend([2, 5])     # [3, 9, 1, 2, 4, 2, 5]
 
+# # Remove
+# nums.remove(2)          # first 2 by value: [3, 9, 1, 4, 2, 5]
+# x = nums.pop(1)         # by index: x = 9, [3, 1, 4, 2, 5]
+# y = nums.pop()          # last item: y = 5, [3, 1, 4, 2]
+
+# # Search
+# nums.index(4)           # 2
+# nums.count(2)           # 1
+
+# # Order
+# nums.sort()             # [1, 2, 3, 4]
+# nums.reverse()          # [4, 3, 2, 1]
+
+# # Copy and empty
+# b = nums.copy()         # separate list: [4, 3, 2, 1]
+# nums.clear()            # nums = [], b is unchanged
 
 
 
