@@ -42,5 +42,72 @@ fruits_list = ["apple", "guava", "mango"]
 # b = nums.copy()         # separate list: [4, 3, 2, 1]
 # nums.clear()            # nums = [], b is unchanged
 
+#mutability in list
+# l = [23, 59, 92, 25, 985]
+# print(l[0])
+# l[0] = 75
+# print(l[0])
+
+
+#List Questions
+
+num_list = [-10, 2, 39, -78, 50, 49, -60]
+# num_list = [10, 20, 50, 79, 90]
+
+# for i in range(0,len(num_list),1):
+#     if num_list[i] < 0:
+#         print(f"{num_list[i]} is -ve")
+#     else:
+#         print(f"{num_list[i]} is +ve")
+
+# sum = 0
+# for val in num_list:
+#     sum += val
+
+# print(f"Mean of {num_list} is = {sum/len(num_list)}")
+
+# greatestVal = num_list[0]
+# for i in range(1, len(num_list), 1):
+#     if num_list[i] > greatestVal:
+#         greatestVal = num_list[i]
+
+# print(f"Greatest Value = {greatestVal} @ index {num_list.index(greatestVal)}")
+
+# largest = num_list[0]
+# secondLargest = num_list[0]
+
+# for i in range(1, len(num_list)):
+#     if num_list[i] > largest:
+#         secondLargest = largest
+#         largest = num_list[i]
+#     elif num_list[i] > secondLargest and num_list[i] != largest:
+#         secondLargest = num_list[i]
+
+# print(largest)
+# print(secondLargest)
+
+
+#list sorted or not
+
+# for i in range(len(num_list)-1):
+#     if num_list[i] > num_list[i+1]:
+#         print("List not sorted")
+#         break
+
+# else:
+#     print("List is sorted")
+    
+
+
+
+
+
+
+
+
+
+
+
+
 
 
