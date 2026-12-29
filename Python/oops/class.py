@@ -90,7 +90,7 @@ print(nikeBag.pockets)
 # here we have written
 # Car().accelerate()
 # and Car().accelerate() is internally Car.accelerate(Car())
-# so self inside the accelerate() gets the Car() object
+# so self inside the accelerate() gets the object created by Car().
 
 # and there is no __init__ method, and hence there are no instance attributes in the Car() object.tyres is a class attribute, which the object can still access.
 
