@@ -101,5 +101,4 @@ print(nikeBag.pockets)
 # print(car.__dict__)    # {'color': 'red'}
 
 # here car.color = "red" 
-# creates an instance attribute inside the object?
-Yes
+# creates an instance attribute inside the object? Yes
