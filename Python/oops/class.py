@@ -70,7 +70,6 @@ print(nikeBag.pockets)
 # nikeBag.show()       
 # internally above line is Bag.show(nikeBag) 
 
-# here the object(which is referred by nikeBag variable) gets passed to self(inside show())
 
 
 
@@ -83,8 +82,8 @@ print(nikeBag.pockets)
 #     def accelerate(self):
 #         print("car accelerates!")
 
-# print(Car().tyres)
-# Car().accelerate()
+# print(Car().tyres) #object 1
+# Car().accelerate() #object 2
 
 # here we have written
 # Car().accelerate()
@@ -94,10 +93,10 @@ print(nikeBag.pockets)
 # and there is no __init__ method, and hence there are no instance attributes in the Car() object.tyres is a class attribute, which the object can still access.
 
 # "no __init__" doesn't always mean "no instance attributes". You can still add them later:
-# python
 
+# car = Car()
 # car.color = "red"
 # print(car.__dict__)    # {'color': 'red'}
 
 # here car.color = "red" 
-# creates an instance attribute inside the object? Yes
+# creates an instance attribute inside the object? Yes, but not in the older Car() objects, because every Car() call creates a new one, the "car" object is different than the previous 2 Car() objects
