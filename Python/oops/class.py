@@ -66,7 +66,6 @@ print(nikeBag.pockets)
 
 # Bag("jute", "1", "0").show() 
 # is effectively i.e internally it is Bag.show(Bag("jute", "1", "0"))
-# and what gets passed to the self(inside show()) is the object created by Bag("jute", "1", "0") after __init__ has filled it with instance attributes.
 
 # nikeBag.show()       
 # internally above line is Bag.show(nikeBag) 
