@@ -66,3 +66,20 @@ print(bg.__dict__)
 
 # The calls go upward (Pune → Bhopal → Factory), but the attributes are set top-down as the calls return.
 # There is only one object, and all three __init__ methods add to it.
+
+# here why can't we write 
+# bg = PuneFactory("Cotton", 2, "Black")
+
+# my question is why do we need to give 4 arguments?
+
+# __init__ gets automatically called when you create an object.
+# PuneFactory(....) creates the object and then calls __init__ on it, automatically.
+# Only one __init__ is called automatically:PuneFactory.__init__
+# The parent versions don't run on their own, which is why you need super().__init__(...)
+# # If PuneFactory had no __init__, Python would automatically call BhopalFactory.__init__, and you'd pass three arguments.(this is possible because of inheritance), 
+# PuneFactory here (in this imaginary scenario, where it has no __init__) has inherited the BhopalFactory's
+# __init__, (note: the __init__ method of BhopalFactory doesn't get copied, just that the class PuneFactory,
+# has access to the __init__ of BhopalFactory)
+
+
+
